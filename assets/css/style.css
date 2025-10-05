@@ -1,0 +1,21 @@
+:root {
+    color-scheme: oklch;
+    --bg-header: oklch(0.8 0.104 87.722);
+    --bg-nav: oklch(0.411 0.05 175.805);
+    --bg-main: oklch(0.592 0.112 227.973);
+    --bg-footer: oklch(0.628 0.204 11.07);
+    --bg-article: oklch(0.917 0.023 95.977);
+    --text-secondary: oklch(0.917 0.023 95.977);
+}
+
+body {
+
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+}
+
+main{
+    background: var(--bg-main);
+}
